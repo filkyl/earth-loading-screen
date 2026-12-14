@@ -1,0 +1,8 @@
+import requests
+
+def get_article(url):
+    headers = {
+        "User-Agent" : "Mozilla/5.0"
+    }
+    response = requests.get(url, headers = headers)
+    return response
